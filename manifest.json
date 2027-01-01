@@ -1,0 +1,20 @@
+{
+  "name": "Jam Analog Material You",
+  "short_name": "Jam M3",
+  "description": "Jam analog, alarm, dan stopwatch dengan bahasa desain Material You (Material Design 3 / AOSP).",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#141218",
+  "theme_color": "#6750A4",
+  "lang": "id",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
